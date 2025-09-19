@@ -1,0 +1,11 @@
+[
+  {
+    "uid": "httpServer",
+    "append": true,
+    "watch": false,
+    "script": "dist-server/endpoints/express.js",
+    "sourceDir": "C:/Users/Arvind Siva/Desktop/Project/varsha project/req_man_be",
+    "logFile": "C:/Users/Arvind Siva/Desktop/Project/varsha project/req_man_be/logs/expressapp.log",
+    "errFile": "C:/Users/Arvind Siva/Desktop/Project/varsha project/req_man_be/logs/error-expressapp.log"
+  }
+]
